@@ -1,6 +1,6 @@
 # Bank Loan Report w/ Power BI
 
-![Introduction](/Images/intro.gif)
+![Introduction](Images/intro.gif)
 
 ## Introduction
 
@@ -23,7 +23,7 @@ The report gives insights into metrics such as *'Total Loan Applications,' 'Tota
 
 ### Page 1: Summary
 
-![Summary Page](/Images/page1.jpg)
+![Summary Page](Images/summary.gif)
 
 - A quick snapshot of bank’s lending key performance metrics.
 - Good loan vs. bad loan comparison to clear show the proportion and amounts categorically.
@@ -32,7 +32,7 @@ The report gives insights into metrics such as *'Total Loan Applications,' 'Tota
 
 ### Page 2: Overview
 
-![Overview Page](/Images/page2.jpg)
+![Overview Page](Images/overview.gif)
 
 - A chart showing key KPIs of the bank by month clearly demonstrating the trend over time.
 - The map visualization of to show geographic distribution.
